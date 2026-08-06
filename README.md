@@ -27,11 +27,6 @@ A modern desktop-based **Employee Management System** developed using **Python**
 
 ---
 
-## 📷 Screenshots
-
-> Add screenshots here
-
----
 
 ## 📂 Project Structure
 
@@ -42,7 +37,6 @@ Employee-Management-System/
 ├── database.py
 ├── employee.db
 ├── assets/
-├── screenshots/
 └── README.md
 ```
 
